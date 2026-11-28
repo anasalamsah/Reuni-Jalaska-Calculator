@@ -1,0 +1,6 @@
+{
+  "name": "Kalkulator Pembiayaan Reuni Akbar JALASKA",
+  "description": "Aplikasi kalkulator dan simulasi pembiayaan Reuni Akbar JALASKA SUPM N Kotaagung Angkatan 1–19 untuk Divisi Keuangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
